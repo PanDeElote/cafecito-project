@@ -1,0 +1,140 @@
+/* ======================================================
+   LOGIN PAGE
+====================================================== */
+
+.login-container {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: var(--gap-xl);
+
+  background: var(--background);
+}
+
+/* ======================================================
+   CARD
+====================================================== */
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: var(--elev-2);
+
+  padding: var(--gap-xl);
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-lg);
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.login-header {
+  text-align: center;
+}
+
+.login-header h1 {
+  margin: 0 0 var(--gap-sm);
+
+  color: var(--text);
+
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.login-header p {
+  margin: 0;
+
+  color: var(--muted);
+
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ======================================================
+   FORM
+====================================================== */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-md);
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.login-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: var(--gap-md);
+
+  padding-top: var(--gap-md);
+
+  border-top: 1px solid var(--border);
+}
+
+.login-footer-link {
+  color: var(--primary);
+
+  text-decoration: none;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  transition:
+    color var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+.login-footer-link:hover {
+  opacity: 0.85;
+}
+
+.login-footer-link:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+
+  border-radius: var(--r2);
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 640px) {
+  .login-container {
+    padding: var(--gap-md);
+  }
+
+  .login-card {
+    padding: var(--gap-lg);
+  }
+
+  .login-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .login-footer {
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+  }
+}

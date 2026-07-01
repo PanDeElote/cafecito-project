@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "684000000000000000000001",
+    "name": "Espresso",
+    "price": 45,
+    "stock": 50,
+    "image": "/img/espresso.webp"
+  },
+  {
+    "_id": "684000000000000000000002",
+    "name": "Americano",
+    "price": 55,
+    "stock": 50,
+    "image": "/img/americano.jpeg"
+  },
+  {
+    "_id": "684000000000000000000003",
+    "name": "Capuchino",
+    "price": 75,
+    "stock": 40,
+    "image": "/img/cappuccino.jpg"
+  },
+  {
+    "_id": "684000000000000000000004",
+    "name": "Latte",
+    "price": 80,
+    "stock": 40,
+    "image": "/img/latte.jpg"
+  },
+  {
+    "_id": "684000000000000000000005",
+    "name": "Mocha",
+    "price": 90,
+    "stock": 35,
+    "image": "/img/mocha.jpg"
+  },
+  {
+    "_id": "68400000000000000000000b",
+    "name": "Chocolate",
+    "price": 70,
+    "stock": 30,
+    "image": "/img/chocolate.jpg"
+  },
+  {
+    "_id": "68400000000000000000000c",
+    "name": "Matcha",
+    "price": 80,
+    "stock": 25,
+    "image": "/img/matcha.jpg"
+  },
+  {
+    "_id": "684000000000000000000006",
+    "name": "Té Chai",
+    "price": 70,
+    "stock": 30,
+    "image": "/img/te-chai.jpg"
+  },
+  {
+    "_id": "684000000000000000000007",
+    "name": "Té Verde",
+    "price": 60,
+    "stock": 30,
+    "image": "/img/te-verde.webp"
+  },
+  {
+    "_id": "684000000000000000000008",
+    "name": "Croissant de Mantequilla",
+    "price": 50,
+    "stock": 25,
+    "image": "/img/croissant.jpg"
+  },
+  {
+    "_id": "684000000000000000000009",
+    "name": "Bagel de Queso Crema",
+    "price": 65,
+    "stock": 20,
+    "image": "/img/baggel-quesocrema.webp"
+  },
+  {
+    "_id": "68400000000000000000000a",
+    "name": "Cheesecake de Frutos Rojos",
+    "price": 110,
+    "stock": 15,
+    "image": "/img/cheesecake.png"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "684100000000000000000001",
+    "name": "Juan Garcia",
+    "phoneOrEmail": "juan.garcia@email.com",
+    "purchasesCount": 5
+  },
+  {
+    "_id": "684100000000000000000002",
+    "name": "Maria Lopez",
+    "phoneOrEmail": "maria.lopez@email.com",
+    "purchasesCount": 12
+  },
+  {
+    "_id": "684100000000000000000003",
+    "name": "Carlos Martinez",
+    "phoneOrEmail": "carlos.martinez@email.com",
+    "purchasesCount": 2
+  },
+  {
+    "_id": "684100000000000000000004",
+    "name": "Ana Rodriguez",
+    "phoneOrEmail": "ana.rodriguez@email.com",
+    "purchasesCount": 8
+  },
+  {
+    "_id": "684100000000000000000005",
+    "name": "Luis Hernandez",
+    "phoneOrEmail": "luis.hernandez@email.com",
+    "purchasesCount": 0
+  }
+]

@@ -1,0 +1,122 @@
+/* ======================================================
+   NAVIGATION
+====================================================== */
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: var(--gap-lg);
+
+  padding: 10px 20px;
+
+  background: var(--surface);
+
+  border-bottom: 1px solid var(--border);
+}
+
+/* ======================================================
+   LEFT LINKS
+====================================================== */
+
+.navigation-links {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+/* ======================================================
+   NAV LINKS
+====================================================== */
+
+.navigation-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8px 14px;
+
+  color: var(--muted);
+
+  text-decoration: none;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  border-radius: var(--radius);
+
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.navigation-link:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.navigation-link--active {
+  background: var(--primary);
+  color: var(--accent-contrast);
+}
+
+/* ======================================================
+   USER AREA
+====================================================== */
+
+.navigation-user {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  flex-shrink: 0;
+}
+
+/* ======================================================
+   USER INFO
+====================================================== */
+
+.navigation-user-info {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  line-height: 1.2;
+}
+
+.navigation-user-name {
+  color: var(--text);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.navigation-user-role {
+  color: var(--muted);
+
+  font-size: 0.75rem;
+
+  text-transform: capitalize;
+}
+
+/* ======================================================
+   BUTTON
+====================================================== */
+
+.navigation-user .button {
+  min-width: 100px;
+}
+
+/* ======================================================
+   STATES
+====================================================== */
+
+.navigation-link:focus-visible,
+.navigation-user .button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,121 @@
+/* ======================================================
+   INPUT COMPONENT
+====================================================== */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  width: 100%;
+}
+
+/* ======================================================
+   LABEL
+====================================================== */
+
+.input-label {
+  color: var(--text);
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ======================================================
+   INPUT FIELD
+====================================================== */
+
+.input-field {
+  width: 100%;
+
+  padding: 10px 12px;
+
+  border: 1px solid var(--border);
+  border-radius: var(--r3);
+
+  background: var(--surface);
+  color: var(--text);
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+
+  box-sizing: border-box;
+}
+
+.input-field::placeholder {
+  color: var(--muted);
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.input-field:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ======================================================
+   DISABLED
+====================================================== */
+
+.input-field:disabled {
+  background: var(--surface-alt);
+  color: var(--muted);
+
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+/* ======================================================
+   ERROR STATE
+====================================================== */
+
+.input-field.input-error {
+  border-color: var(--danger);
+}
+
+.input-field.input-error:focus {
+  border-color: var(--danger);
+}
+
+.input-error-text {
+  color: var(--danger);
+
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* ======================================================
+   AUTOFILL
+====================================================== */
+
+.input-field:-webkit-autofill,
+.input-field:-webkit-autofill:hover,
+.input-field:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--text);
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 768px) {
+  .input-label {
+    font-size: 13px;
+  }
+
+  .input-field {
+    font-size: 16px;
+  }
+}

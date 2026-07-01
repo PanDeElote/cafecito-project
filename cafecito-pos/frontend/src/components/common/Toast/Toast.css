@@ -1,0 +1,140 @@
+/* ======================================================
+   TOAST
+====================================================== */
+
+.toast {
+  display: flex;
+  align-items: flex-start;
+
+  gap: var(--gap-md);
+
+  min-width: 320px;
+  max-width: 420px;
+
+  padding: var(--gap-md);
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-left-width: 4px;
+  border-radius: var(--radius);
+
+  box-shadow: var(--elev-2);
+
+  animation: toast-slide-in 0.25s ease;
+
+  overflow: hidden;
+}
+
+/* ======================================================
+   ICON
+====================================================== */
+
+.toast-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  font-size: 1.25rem;
+
+  margin-top: 2px;
+}
+
+/* ======================================================
+   CONTENT
+====================================================== */
+
+.toast-content {
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+
+  min-width: 0;
+
+  flex: 1;
+}
+
+.toast-title {
+  color: var(--text);
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  line-height: 1.2;
+}
+
+.toast-message {
+  color: var(--muted);
+
+  font-size: 0.875rem;
+  line-height: 1.5;
+
+  word-break: break-word;
+}
+
+/* ======================================================
+   INFO
+====================================================== */
+
+.toast-info {
+  border-left-color: var(--primary);
+}
+
+.toast-info .toast-icon {
+  color: var(--primary);
+}
+
+/* ======================================================
+   SUCCESS
+====================================================== */
+
+.toast-success {
+  border-left-color: var(--success);
+}
+
+.toast-success .toast-icon {
+  color: var(--success);
+}
+
+/* ======================================================
+   WARNING
+====================================================== */
+
+.toast-warning {
+  border-left-color: var(--warning);
+}
+
+.toast-warning .toast-icon {
+  color: var(--warning);
+}
+
+/* ======================================================
+   ERROR
+====================================================== */
+
+.toast-error {
+  border-left-color: var(--danger);
+}
+
+.toast-error .toast-icon {
+  color: var(--danger);
+}
+
+/* ======================================================
+   ANIMATION
+====================================================== */
+
+@keyframes toast-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,204 @@
+/* ======================================================
+   ICON COMPONENT
+====================================================== */
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  line-height: 1;
+  color: inherit;
+
+  vertical-align: middle;
+}
+
+/* ======================================================
+   SVG
+====================================================== */
+
+.icon svg {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  color: inherit;
+}
+
+/* ======================================================
+   COLOR VARIANTS
+====================================================== */
+
+.icon-primary {
+  color: var(--primary);
+}
+
+.icon-secondary {
+  color: var(--muted);
+}
+
+.icon-success {
+  color: var(--success);
+}
+
+.icon-warning {
+  color: var(--warning);
+}
+
+.icon-danger {
+  color: var(--danger);
+}
+
+.icon-info {
+  color: var(--info);
+}
+
+/* ======================================================
+   SURFACE VARIANTS
+====================================================== */
+
+.icon-on-primary,
+.icon-on-success,
+.icon-on-danger,
+.icon-on-info {
+  color: var(--accent-contrast);
+}
+
+/* ======================================================
+   INTERACTIVE
+====================================================== */
+
+.icon-interactive {
+  cursor: pointer;
+
+  transition:
+    color var(--transition-fast),
+    opacity var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.icon-interactive:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.icon-interactive:active {
+  transform: translateY(0);
+}
+
+[data-theme="dark"] .icon-interactive:hover {
+  opacity: 0.95;
+}
+
+/* ======================================================
+   ROTATIONS
+====================================================== */
+
+.icon-rotate-90 {
+  transform: rotate(90deg);
+}
+
+.icon-rotate-180 {
+  transform: rotate(180deg);
+}
+
+.icon-rotate-270 {
+  transform: rotate(270deg);
+}
+
+/* ======================================================
+   COMMON SIZES
+====================================================== */
+
+.icon-xs {
+  width: 12px;
+  height: 12px;
+}
+
+.icon-sm {
+  width: 16px;
+  height: 16px;
+}
+
+.icon-md {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-lg {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-xl {
+  width: 32px;
+  height: 32px;
+}
+
+/* ======================================================
+   SPIN
+====================================================== */
+
+@keyframes icon-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.icon-spin {
+  animation: icon-spin 1.2s linear infinite;
+}
+
+/* ======================================================
+   PULSE
+====================================================== */
+
+@keyframes icon-pulse {
+  0% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.6;
+  }
+}
+
+.icon-pulse {
+  animation: icon-pulse 2.5s ease-in-out infinite;
+}
+
+/* ======================================================
+   DISABLED
+====================================================== */
+
+.icon-disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+/* ======================================================
+   INSIDE BUTTONS
+====================================================== */
+
+.btn .icon {
+  margin: 0;
+}
+
+/* ======================================================
+   INSIDE TABLES
+====================================================== */
+
+.table .icon {
+  vertical-align: middle;
+}

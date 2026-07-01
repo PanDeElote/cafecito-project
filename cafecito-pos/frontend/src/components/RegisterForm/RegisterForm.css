@@ -1,0 +1,138 @@
+/* ======================================================
+   REGISTER PAGE
+====================================================== */
+
+.register-container {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: var(--gap-xl);
+
+  background: var(--background);
+}
+
+/* ======================================================
+   CARD
+====================================================== */
+
+.register-card {
+  width: 100%;
+  max-width: 520px;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-lg);
+
+  padding: var(--gap-xl);
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: var(--elev-2);
+}
+
+.register-card h2 {
+  margin: 0;
+
+  color: var(--text);
+
+  text-align: center;
+
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ======================================================
+   FORM
+====================================================== */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-md);
+}
+
+/* ======================================================
+   EMAIL STATUS
+====================================================== */
+
+.email-status {
+  margin-top: 6px;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.email-status--checking {
+  color: var(--info);
+}
+
+.email-status--available {
+  color: var(--success);
+}
+
+.email-status--taken {
+  color: var(--danger);
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.register-footer {
+  padding-top: var(--gap-md);
+
+  text-align: center;
+
+  border-top: 1px solid var(--border);
+}
+
+.register-footer a {
+  color: var(--primary);
+
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  transition:
+    color var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+.register-footer a:hover {
+  opacity: 0.85;
+}
+
+.register-footer a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+
+  border-radius: var(--r2);
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 640px) {
+  .register-container {
+    padding: var(--gap-md);
+  }
+
+  .register-card {
+    padding: var(--gap-lg);
+  }
+
+  .register-card h2 {
+    font-size: 1.75rem;
+  }
+}

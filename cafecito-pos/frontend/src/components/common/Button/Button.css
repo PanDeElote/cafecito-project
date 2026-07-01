@@ -1,0 +1,171 @@
+/* ======================================================
+   BUTTON COMPONENT
+====================================================== */
+
+.btn {
+  position: relative;
+
+  border: none;
+  border-radius: var(--r3);
+
+  padding: 10px 16px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-sm);
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+  user-select: none;
+
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+
+  text-decoration: none;
+}
+
+/* ======================================================
+   INTERACTION
+====================================================== */
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* ======================================================
+   VARIANTS
+====================================================== */
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--accent-contrast);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.btn-success {
+  background: var(--success);
+  color: var(--accent-contrast);
+}
+
+.btn-success:hover:not(:disabled) {
+  background: var(--success-hover);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: var(--accent-contrast);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: var(--danger-hover);
+}
+
+.btn-info {
+  background: var(--info);
+  color: var(--accent-contrast);
+}
+
+.btn-info:hover:not(:disabled) {
+  background: var(--info-hover);
+}
+
+.btn-secondary {
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--border);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--surface-alt);
+}
+
+/* ======================================================
+   SIZES
+====================================================== */
+
+.btn-sm {
+  min-height: 32px;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.btn-base {
+  min-height: 40px;
+}
+
+.btn-lg {
+  min-height: 48px;
+  padding: 12px 20px;
+  font-size: 15px;
+}
+
+/* ======================================================
+   FULL WIDTH
+====================================================== */
+
+.btn-block {
+  width: 100%;
+}
+
+/* ======================================================
+   ICON SUPPORT
+====================================================== */
+
+.btn svg {
+  flex-shrink: 0;
+}
+
+/* ======================================================
+   DISABLED
+====================================================== */
+
+.btn:disabled,
+.btn-disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none;
+}
+
+/* ======================================================
+   LOADING STATE (future-proof)
+====================================================== */
+
+.btn-loading {
+  cursor: wait;
+}
+
+.btn-loading > * {
+  pointer-events: none;
+}

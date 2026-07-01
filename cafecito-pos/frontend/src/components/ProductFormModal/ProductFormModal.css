@@ -1,0 +1,159 @@
+/* ======================================================
+   OVERLAY
+====================================================== */
+
+.product-form-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 32px;
+
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+
+  z-index: 5000;
+}
+
+/* ======================================================
+   MODAL
+====================================================== */
+
+.product-form-modal {
+  width: 100%;
+  max-width: 520px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: var(--elev-3);
+
+  overflow: hidden;
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.product-form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px 22px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.product-form-header h2 {
+  margin: 0;
+
+  color: var(--text);
+
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.product-form-close {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+
+  border: none;
+  border-radius: 8px;
+
+  color: var(--muted);
+
+  font-size: 1.1rem;
+
+  cursor: pointer;
+
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.product-form-close:hover:not(:disabled) {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.product-form-close:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+/* ======================================================
+   FORM
+====================================================== */
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+
+  padding: 22px;
+}
+
+/* ======================================================
+   INPUTS
+====================================================== */
+
+.product-form .input-group {
+  margin: 0;
+}
+
+.product-form .input-field {
+  width: 100%;
+}
+
+/* ======================================================
+   ACTIONS
+====================================================== */
+
+.product-form-actions {
+  display: flex;
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  margin-top: 8px;
+
+  padding-top: 18px;
+
+  border-top: 1px solid var(--border);
+}
+
+.product-form-actions .button {
+  min-width: 140px;
+}
+
+/* ======================================================
+   ERROR
+====================================================== */
+
+.product-form .error-message {
+  margin: 0;
+}
+
+/* ======================================================
+   LOADING
+====================================================== */
+
+.product-form .loading {
+  justify-content: center;
+}

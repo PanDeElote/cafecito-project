@@ -1,0 +1,117 @@
+/* ======================================================
+   HOME LAYOUT
+====================================================== */
+
+.home {
+  width: 100%;
+}
+
+.home-body {
+  padding: var(--gap-lg);
+}
+
+.home-content {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-lg);
+
+  width: 100%;
+}
+
+/* ======================================================
+   MAIN CONTENT
+====================================================== */
+
+.home-main {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+/* ======================================================
+   SEARCH
+====================================================== */
+
+.home-search {
+  width: 45%;
+}
+
+.home-search .search {
+  width: 100%;
+}
+
+/* ======================================================
+   PRODUCT LIST
+====================================================== */
+
+.home-main .list {
+  width: 100%;
+}
+
+/* ======================================================
+   CART
+====================================================== */
+
+.cart-sidebar {
+  width: 360px;
+  flex-shrink: 0;
+
+  align-self: stretch;
+}
+
+/* ======================================================
+   PAGINATION
+====================================================== */
+
+.home-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: var(--gap-lg);
+
+  margin-top: var(--gap-md);
+}
+
+.home-pagination_button {
+  min-width: 110px;
+
+  padding: 10px 16px;
+
+  background: var(--surface);
+  color: var(--text);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  font-size: .875rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.home-pagination_button:hover:not(:disabled) {
+  background: var(--primary);
+  color: var(--accent-contrast);
+
+  border-color: var(--primary);
+}
+
+.home-pagination_button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.home-pagination_text {
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--text);
+}

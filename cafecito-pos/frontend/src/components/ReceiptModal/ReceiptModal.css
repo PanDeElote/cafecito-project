@@ -1,0 +1,300 @@
+/* ======================================================
+   OVERLAY
+====================================================== */
+
+.sale-success-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: var(--gap-xl);
+
+  background: rgba(0, 0, 0, 0.45);
+
+  backdrop-filter: blur(2px);
+
+  z-index: 1300;
+}
+
+/* ======================================================
+   MODAL
+====================================================== */
+
+.sale-success-modal {
+  display: flex;
+  flex-direction: column;
+
+  width: min(760px, 90vw);
+  max-height: 90vh;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: var(--elev-3);
+
+  overflow: hidden;
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.sale-success-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  padding: var(--gap-lg);
+
+  border-bottom: 1px solid var(--border);
+
+  background: var(--surface);
+}
+
+.sale-success-header h2 {
+  margin: 0;
+
+  color: var(--success);
+
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.sale-success-header p {
+  margin: 6px 0 0;
+
+  color: var(--muted);
+
+  font-size: .95rem;
+}
+
+.sale-success-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: var(--muted);
+
+  font-size: 1.25rem;
+
+  cursor: pointer;
+
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.sale-success-close:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+/* ======================================================
+   TICKET
+====================================================== */
+
+.sale-ticket {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-lg);
+
+  flex: 1;
+
+  padding: var(--gap-xl);
+
+  overflow-y: auto;
+
+  background: var(--surface);
+}
+
+/* ======================================================
+   TICKET HEADER
+====================================================== */
+
+.sale-ticket-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 4px;
+
+  text-align: center;
+}
+
+.sale-ticket-header h3 {
+  margin: 0;
+
+  color: var(--text);
+
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.sale-ticket-header span {
+  color: var(--muted);
+
+  font-size: .9rem;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ======================================================
+   TICKET INFO
+====================================================== */
+
+.sale-ticket-info {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.sale-ticket-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: var(--gap-md);
+
+  color: var(--text);
+
+  font-size: .95rem;
+}
+
+.sale-ticket-row span:first-child {
+  color: var(--muted);
+}
+
+.sale-ticket-row span:last-child {
+  text-align: right;
+
+  font-weight: 600;
+
+  word-break: break-word;
+}
+
+/* ======================================================
+   DIVIDER
+====================================================== */
+
+.sale-ticket-divider {
+  border-top: 1px dashed var(--border);
+}
+
+/* ======================================================
+   ITEMS
+====================================================== */
+
+.sale-ticket-items {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-sm);
+}
+
+.sale-ticket-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: var(--gap-md);
+
+  padding-bottom: var(--gap-sm);
+}
+
+.sale-ticket-product {
+  color: var(--text);
+
+  font-weight: 600;
+}
+
+.sale-ticket-qty {
+  margin-top: 2px;
+
+  color: var(--muted);
+
+  font-size: .85rem;
+}
+
+.sale-ticket-item strong {
+  color: var(--text);
+
+  white-space: nowrap;
+}
+
+/* ======================================================
+   SUMMARY
+====================================================== */
+
+.sale-ticket-summary {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.sale-ticket-total {
+  margin-top: var(--gap-sm);
+  padding-top: var(--gap-sm);
+
+  border-top: 1px solid var(--border);
+
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.sale-ticket-total span:last-child {
+  color: var(--success);
+
+  font-size: 1.15rem;
+}
+
+/* ======================================================
+   ACTIONS
+====================================================== */
+
+.sale-success-actions {
+  display: flex;
+  justify-content: flex-end;
+
+  gap: var(--gap-md);
+
+  padding: var(--gap-lg);
+
+  border-top: 1px solid var(--border);
+
+  background: var(--surface);
+}
+
+/* ======================================================
+   SCROLLBAR
+====================================================== */
+
+.sale-ticket::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sale-ticket::-webkit-scrollbar-thumb {
+  background: var(--border);
+
+  border-radius: 999px;
+}
+
+.sale-ticket::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}

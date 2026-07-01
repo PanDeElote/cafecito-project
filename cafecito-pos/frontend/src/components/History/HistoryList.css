@@ -1,0 +1,75 @@
+/* ======================================================
+   HISTORY LIST
+====================================================== */
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-lg);
+
+  width: 100%;
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.history-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: var(--gap-lg);
+}
+
+.history-list-header h2 {
+  margin: 0;
+
+  color: var(--text);
+
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+/* ======================================================
+   SEARCH
+====================================================== */
+
+.history-list-header .search {
+  width: 340px;
+
+  flex-shrink: 0;
+}
+
+/* ======================================================
+   GRID
+====================================================== */
+
+.history-list-content {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(300px, 1fr)
+  );
+
+  gap: var(--gap-md);
+}
+
+/* ======================================================
+   STATES
+====================================================== */
+
+.history-list > .loading,
+.history-list > .error-message {
+  margin-top: var(--gap-xl);
+}
+
+/* ======================================================
+   PAGINATION
+====================================================== */
+
+.history-list .pagination {
+  margin-top: var(--gap-md);
+}

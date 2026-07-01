@@ -1,0 +1,118 @@
+/* ======================================================
+   SALE HISTORY CARD
+====================================================== */
+
+.sale-history-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-md);
+
+  padding: var(--gap-md);
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.sale-history-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--elev-1);
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.sale-history-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: var(--gap-md);
+
+  padding-bottom: var(--gap-sm);
+
+  border-bottom: 1px solid var(--border);
+}
+
+.sale-history-card-id {
+  margin: 0 0 4px;
+
+  color: var(--text);
+
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.sale-history-card-date {
+  display: block;
+
+  color: var(--muted);
+
+  font-size: 0.8rem;
+}
+
+.sale-history-card-total {
+  color: var(--primary);
+
+  font-size: 1.25rem;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+/* ======================================================
+   BODY
+====================================================== */
+
+.sale-history-card-body {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.sale-history-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: var(--gap-md);
+
+  font-size: 0.875rem;
+}
+
+.sale-history-row span {
+  color: var(--muted);
+}
+
+.sale-history-row strong {
+  color: var(--text);
+
+  font-weight: 600;
+
+  text-align: right;
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.sale-history-card-footer {
+  display: flex;
+  justify-content: flex-end;
+
+  padding-top: var(--gap-sm);
+
+  border-top: 1px solid var(--border);
+}
+
+.sale-history-card-footer .button {
+  min-width: 140px;
+}

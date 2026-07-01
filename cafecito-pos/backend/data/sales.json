@@ -1,0 +1,113 @@
+[
+  {
+    "_id": "684200000000000000000001",
+    "saleId": "SALE-0001",
+    "customerId": "684100000000000000000001",
+    "paymentMethod": "cash",
+    "items": [
+      {
+        "productId": "684000000000000000000003",
+        "productNameSnapshot": "Capuchino",
+        "unitPriceSnapshot": 75,
+        "quantity": 2,
+        "lineTotal": 150
+      },
+      {
+        "productId": "684000000000000000000008",
+        "productNameSnapshot": "Croissant de Mantequilla",
+        "unitPriceSnapshot": 50,
+        "quantity": 1,
+        "lineTotal": 50
+      }
+    ],
+    "subtotal": 200,
+    "discountPercent": 0,
+    "discountAmount": 0,
+    "total": 200
+  },
+  {
+    "_id": "684200000000000000000002",
+    "saleId": "SALE-0002",
+    "customerId": "684100000000000000000002",
+    "paymentMethod": "card",
+    "items": [
+      {
+        "productId": "684000000000000000000004",
+        "productNameSnapshot": "Latte",
+        "unitPriceSnapshot": 80,
+        "quantity": 1,
+        "lineTotal": 80
+      },
+      {
+        "productId": "68400000000000000000000a",
+        "productNameSnapshot": "Cheesecake de Frutos Rojos",
+        "unitPriceSnapshot": 110,
+        "quantity": 1,
+        "lineTotal": 110
+      }
+    ],
+    "subtotal": 190,
+    "discountPercent": 10,
+    "discountAmount": 19,
+    "total": 171
+  },
+  {
+    "_id": "684200000000000000000003",
+    "saleId": "SALE-0003",
+    "customerId": "684100000000000000000004",
+    "paymentMethod": "transfer",
+    "items": [
+      {
+        "productId": "684000000000000000000002",
+        "productNameSnapshot": "Americano",
+        "unitPriceSnapshot": 55,
+        "quantity": 2,
+        "lineTotal": 110
+      },
+      {
+        "productId": "684000000000000000000009",
+        "productNameSnapshot": "Bagel de Queso Crema",
+        "unitPriceSnapshot": 65,
+        "quantity": 1,
+        "lineTotal": 65
+      }
+    ],
+    "subtotal": 175,
+    "discountPercent": 0,
+    "discountAmount": 0,
+    "total": 175
+  },
+  {
+    "_id": "684200000000000000000004",
+    "saleId": "SALE-0004",
+    "customerId": "684100000000000000000005",
+    "paymentMethod": "card",
+    "items": [
+      {
+        "productId": "684000000000000000000005",
+        "productNameSnapshot": "Mocha",
+        "unitPriceSnapshot": 90,
+        "quantity": 1,
+        "lineTotal": 90
+      },
+      {
+        "productId": "684000000000000000000006",
+        "productNameSnapshot": "Té Chai",
+        "unitPriceSnapshot": 70,
+        "quantity": 2,
+        "lineTotal": 140
+      },
+      {
+        "productId": "684000000000000000000008",
+        "productNameSnapshot": "Croissant de Mantequilla",
+        "unitPriceSnapshot": 50,
+        "quantity": 1,
+        "lineTotal": 50
+      }
+    ],
+    "subtotal": 280,
+    "discountPercent": 5,
+    "discountAmount": 14,
+    "total": 266
+  }
+]

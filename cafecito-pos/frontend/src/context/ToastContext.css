@@ -1,0 +1,19 @@
+.toast-container {
+  position: fixed;
+
+  bottom: 20px;
+  left: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--gap-sm);
+
+  z-index: 9999;
+
+  pointer-events: none;
+}
+
+.toast-container .toast {
+  pointer-events: auto;
+}

@@ -1,0 +1,63 @@
+/* ======================================================
+   ERROR MESSAGE COMPONENT
+====================================================== */
+
+.error-message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-sm);
+
+  width: 100%;
+
+  padding: 10px 12px;
+
+  border: 1px solid var(--danger-border);
+  border-radius: var(--r3);
+
+  background: var(--danger-bg);
+  color: var(--danger-text);
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  box-sizing: border-box;
+
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+/* ======================================================
+   INLINE VARIANT
+====================================================== */
+
+.error-message-inline {
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  color: var(--danger);
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ======================================================
+   LINKS
+====================================================== */
+
+.error-message a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ======================================================
+   EMPTY STATE PROTECTION
+====================================================== */
+
+.error-message:empty {
+  display: none;
+}

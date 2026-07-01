@@ -1,0 +1,88 @@
+/* ======================================================
+   BADGE COMPONENT
+====================================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 24px;
+
+  padding: 4px 10px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+
+  white-space: nowrap;
+  user-select: none;
+
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+/* ======================================================
+   STATUS VARIANTS
+====================================================== */
+
+.badge-success {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.badge-danger {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
+
+.badge-warning {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.badge-info {
+  background: var(--info-bg);
+  color: var(--info-text);
+}
+
+/* ======================================================
+   OPTIONAL SIZES
+====================================================== */
+
+.badge-sm {
+  min-height: 20px;
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.badge-lg {
+  min-height: 28px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* ======================================================
+   OPTIONAL OUTLINE VARIANTS
+====================================================== */
+
+.badge-outline {
+  background: transparent;
+  border: 1px solid currentColor;
+}
+
+/* ======================================================
+   INTERACTIVE
+====================================================== */
+
+.badge-clickable {
+  cursor: pointer;
+}
+
+.badge-clickable:hover {
+  filter: brightness(0.95);
+}

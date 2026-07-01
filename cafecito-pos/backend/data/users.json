@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "683f20000000000000000001",
+    "username": "JhonDoe",
+    "email": "jhondoe@email.com",
+    "role": "admin",
+    "isActive": true
+  },
+  {
+    "_id": "683f20000000000000000002",
+    "username": "JaneDoe",
+    "email": "janedoe@email.com",
+    "role": "seller",
+    "isActive": true
+  }
+]
